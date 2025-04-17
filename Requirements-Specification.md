@@ -1,12 +1,14 @@
-The different activities of RE should be supported by adequate
-tools that ideally integrate and continue processing the already
-existing information
-- The information could have been generated during RE (e.g.,
-natural language or model-based requirements) or could have
-been used as the basis for requirements (e.g., conversation
-minutes, goal documents, lists of stakeholders)
-- In practice, the most known tools for RE are tools that support
-the management of requirements
-- Along with requirements management (RM) tools, there are also
-tools in RE that support the elicitation, documentation,
-negotiation and validation of requirements
+## Library Management System
+### Functional Requirements
+- FR01: The system shall allow users to register and log in.
+- FR02: The system shall allow users to search for books by title, author, or ISBN.
+- FR03: The system shall allow users to borrow available books.
+- FR04: The system shall allow users to return borrowed books.
+- FR05: The system shall allow an admin to add, update, or remove books.
+- FR06 (optional): The system shall allow users to view their borrowing history.
+- FR07 (optional): The system shall notify users via email about due dates.
+### Non-Functional Requirements
+- NFR01: The system should be available 99% of the time.
+- NFR02: The system shall respond to user queries within 2 seconds.
+- NFR03: The system shall support up to 100 concurrent users.
+- NFR04 (optional): The system interface should be mobile-friendly.
